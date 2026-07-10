@@ -1,0 +1,37 @@
+{
+  "business": "Old Cannon Tattoo Art Gallery",
+  "vertical": "tattoo",
+  "category": "Tattoo studio",
+  "city": "Kannapolis NC",
+  "slug": "old-cannon-tattoo-art-gallery",
+  "art_direction": "Black ink shop with blood-red accent; bold display",
+  "theme_key": "black-blood",
+  "layout_variant": 0,
+  "colors": {
+    "ink": "#0D0D0D",
+    "paper": "#F4F2F0",
+    "accent": "#C41E3A",
+    "secondary": "#E8C547"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(704) 925-1054",
+    "address": "202 Oak Ave, Kannapolis 28081",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
